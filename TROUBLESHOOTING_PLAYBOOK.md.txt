@@ -1,0 +1,55 @@
+# IT & Cloud Troubleshooting Playbook
+
+## 1. Network Issues
+Symptoms: No internet, slow connection, apps not loading  
+Possible Causes: Router problems, DNS issues, Wi-Fi interference  
+
+Steps:
+1. Make sure the device is connected to Wi-Fi or Ethernet.
+2. Restart the router or modem.
+3. Run the device’s built-in network diagnostics.
+4. Test the connection using another device.
+5. Flush DNS or renew the IP address.
+6. Escalate if the issue continues.
+
+---
+
+## 2. VPN Not Connecting
+Symptoms: VPN stuck on “connecting,” disconnects, or authentication errors  
+Possible Causes: Network restrictions, expired credentials, MFA issues  
+
+Steps:
+1. Confirm the device has an active internet connection.
+2. Restart the VPN client.
+3. Re-enter username and password.
+4. Make sure MFA is working properly.
+5. Try connecting from a different network.
+6. Escalate to the network or security team if needed.
+
+---
+
+## 3. AWS IAM: “Access Denied”
+Symptoms: User cannot access S3, EC2, or other AWS resources  
+Possible Causes: Missing permissions, wrong IAM role, policy conflicts  
+
+Steps:
+1. Confirm the user’s identity and role.
+2. Check the IAM policy attached to the user or role.
+3. Look for any explicit deny statements.
+4. Make sure the correct role is being assumed.
+5. Test access using an admin role (if allowed).
+6. Escalate to the cloud admin if the issue persists.
+
+---
+
+## 4. EC2 Instance Unreachable
+Symptoms: Cannot SSH or RDP into an EC2 instance  
+Possible Causes: Security group rules, network ACLs, instance state  
+
+Steps:
+1. Check if the instance is running.
+2. Review inbound rules in the security group.
+3. Check VPC and subnet ACLs for blocked traffic.
+4. Test the connection from another machine or network.
+5. Restart the instance if appropriate.
+6. Escalate to the cloud admin if the issue continues.
